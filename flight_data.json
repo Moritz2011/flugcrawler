@@ -13600,5 +13600,87 @@
       }
     },
     "timestamp": "2026-12-10T21:41:29.219820"
+  },
+  "2026-12-11": {
+    "trip": "2027-05-mallorca",
+    "combos": [
+      {
+        "out_date": "2027-05-13",
+        "ret_date": "2027-05-17",
+        "nights": 4,
+        "window": "Alternative",
+        "out_price": 117.99,
+        "out_airline": "Ryanair",
+        "ret_price": 128.99,
+        "ret_airline": "Ryanair",
+        "total": 246.98
+      },
+      {
+        "out_date": "2027-05-27",
+        "ret_date": "2027-05-31",
+        "nights": 4,
+        "window": "Hauptzeitraum",
+        "out_price": 129.99,
+        "out_airline": "Ryanair",
+        "ret_price": 145.0,
+        "ret_airline": "Eurowings",
+        "total": 274.99
+      },
+      {
+        "out_date": "2027-05-28",
+        "ret_date": "2027-06-01",
+        "nights": 4,
+        "window": "Hauptzeitraum",
+        "out_price": 172.28,
+        "out_airline": "Ryanair",
+        "ret_price": 104.99,
+        "ret_airline": "Ryanair",
+        "total": 277.27
+      },
+      {
+        "out_date": "2027-05-26",
+        "ret_date": "2027-05-30",
+        "nights": 4,
+        "window": "Hauptzeitraum",
+        "out_price": 68.05,
+        "out_airline": "Ryanair",
+        "ret_price": 265.0,
+        "ret_airline": "Eurowings",
+        "total": 333.05
+      }
+    ],
+    "best": {
+      "out_date": "2027-05-13",
+      "ret_date": "2027-05-17",
+      "nights": 4,
+      "window": "Alternative",
+      "out_price": 117.99,
+      "out_airline": "Ryanair",
+      "ret_price": 128.99,
+      "ret_airline": "Ryanair",
+      "total": 246.98
+    },
+    "sources": {
+      "Google Flights Direktflüge": {
+        "out": 0,
+        "out_total": 4,
+        "ret": 3,
+        "ret_total": 4,
+        "airlines": [
+          "Condor",
+          "Eurowings",
+          "Ryanair"
+        ],
+        "issues": []
+      },
+      "Ryanair API": {
+        "out": 4,
+        "out_total": 4,
+        "ret": 4,
+        "ret_total": 4,
+        "issues": []
+      }
+    },
+    "timestamp": "2026-12-11T22:43:01.941464"
   }
 }
