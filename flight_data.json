@@ -13933,37 +13933,37 @@
     "trip": "2027-05-mallorca",
     "combos": [
       {
-        "out_date": "2027-05-28",
-        "ret_date": "2027-06-01",
-        "nights": 4,
-        "window": "Hauptzeitraum",
-        "out_price": 81.0,
-        "out_airline": "Condor",
-        "ret_price": 101.99,
-        "ret_airline": "Ryanair",
-        "total": 182.99
-      },
-      {
         "out_date": "2027-05-13",
         "ret_date": "2027-05-17",
         "nights": 4,
         "window": "Alternative",
         "out_price": 117.99,
         "out_airline": "Ryanair",
-        "ret_price": 95.0,
-        "ret_airline": "Eurowings",
-        "total": 212.99
+        "ret_price": 129.82,
+        "ret_airline": "Ryanair",
+        "total": 247.81
       },
       {
         "out_date": "2027-05-27",
         "ret_date": "2027-05-31",
         "nights": 4,
         "window": "Hauptzeitraum",
-        "out_price": 110.99,
+        "out_price": 94.99,
         "out_airline": "Ryanair",
-        "ret_price": 172.99,
+        "ret_price": 162.99,
         "ret_airline": "Ryanair",
-        "total": 283.98
+        "total": 257.98
+      },
+      {
+        "out_date": "2027-05-28",
+        "ret_date": "2027-06-01",
+        "nights": 4,
+        "window": "Hauptzeitraum",
+        "out_price": 172.28,
+        "out_airline": "Ryanair",
+        "ret_price": 100.99,
+        "ret_airline": "Ryanair",
+        "total": 273.27
       },
       {
         "out_date": "2027-05-26",
@@ -13972,33 +13972,29 @@
         "window": "Hauptzeitraum",
         "out_price": 69.06,
         "out_airline": "Ryanair",
-        "ret_price": 265.0,
-        "ret_airline": "Eurowings",
-        "total": 334.06
+        "ret_price": 296.01,
+        "ret_airline": "Ryanair",
+        "total": 365.07
       }
     ],
     "best": {
-      "out_date": "2027-05-28",
-      "ret_date": "2027-06-01",
+      "out_date": "2027-05-13",
+      "ret_date": "2027-05-17",
       "nights": 4,
-      "window": "Hauptzeitraum",
-      "out_price": 81.0,
-      "out_airline": "Condor",
-      "ret_price": 101.99,
+      "window": "Alternative",
+      "out_price": 117.99,
+      "out_airline": "Ryanair",
+      "ret_price": 129.82,
       "ret_airline": "Ryanair",
-      "total": 182.99
+      "total": 247.81
     },
     "sources": {
       "Google Flights Direktflüge": {
-        "out": 4,
+        "out": 0,
         "out_total": 4,
-        "ret": 3,
+        "ret": 0,
         "ret_total": 4,
-        "airlines": [
-          "Condor",
-          "Eurowings",
-          "Ryanair"
-        ],
+        "airlines": [],
         "issues": []
       },
       "Ryanair API": {
@@ -14009,6 +14005,6 @@
         "issues": []
       }
     },
-    "timestamp": "2026-12-16T01:46:20.195426"
+    "timestamp": "2026-12-16T16:30:55.961225"
   }
 }
