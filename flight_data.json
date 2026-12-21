@@ -14318,5 +14318,83 @@
       }
     },
     "timestamp": "2026-12-20T11:25:55.651026"
+  },
+  "2026-12-21": {
+    "trip": "2027-05-mallorca",
+    "combos": [
+      {
+        "out_date": "2027-05-13",
+        "ret_date": "2027-05-17",
+        "nights": 4,
+        "window": "Alternative",
+        "out_price": 117.99,
+        "out_airline": "Ryanair",
+        "ret_price": 141.99,
+        "ret_airline": "Ryanair",
+        "total": 259.98
+      },
+      {
+        "out_date": "2027-05-27",
+        "ret_date": "2027-05-31",
+        "nights": 4,
+        "window": "Hauptzeitraum",
+        "out_price": 99.99,
+        "out_airline": "Ryanair",
+        "ret_price": 160.99,
+        "ret_airline": "Ryanair",
+        "total": 260.98
+      },
+      {
+        "out_date": "2027-05-28",
+        "ret_date": "2027-06-01",
+        "nights": 4,
+        "window": "Hauptzeitraum",
+        "out_price": 172.28,
+        "out_airline": "Ryanair",
+        "ret_price": 96.99,
+        "ret_airline": "Ryanair",
+        "total": 269.27
+      },
+      {
+        "out_date": "2027-05-26",
+        "ret_date": "2027-05-30",
+        "nights": 4,
+        "window": "Hauptzeitraum",
+        "out_price": 70.07,
+        "out_airline": "Ryanair",
+        "ret_price": 296.01,
+        "ret_airline": "Ryanair",
+        "total": 366.08
+      }
+    ],
+    "best": {
+      "out_date": "2027-05-13",
+      "ret_date": "2027-05-17",
+      "nights": 4,
+      "window": "Alternative",
+      "out_price": 117.99,
+      "out_airline": "Ryanair",
+      "ret_price": 141.99,
+      "ret_airline": "Ryanair",
+      "total": 259.98
+    },
+    "sources": {
+      "Google Flights Direktflüge": {
+        "out": 0,
+        "out_total": 4,
+        "ret": 0,
+        "ret_total": 4,
+        "airlines": [],
+        "issues": []
+      },
+      "Ryanair API": {
+        "out": 4,
+        "out_total": 4,
+        "ret": 4,
+        "ret_total": 4,
+        "issues": []
+      }
+    },
+    "timestamp": "2026-12-21T13:53:32.897879"
   }
 }
